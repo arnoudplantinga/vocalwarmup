@@ -68,6 +68,7 @@ Settings persist in `localStorage`.
 | Octave Arpeggio | 1 3 5 8 5 3 1, eighth notes | 70 BPM | 5.1 s |
 | Sustained Fifth | root, fifth, root — one beat each | 80 BPM | 4.5 s |
 | Octave Siren (lip trill) | scale run up an octave and back, sixteenths | 80 BPM | 5.4 s |
+| Slow Octave Leap | root for 2 beats, octave above for 4 beats | 60 BPM | 9.0 s |
 
 Durations are in beats, so the tempo slider is the pulse you count: pattern notes are eighths
 (two per beat), and each sequence is framed by a chord on its root — `chordStart` before the
