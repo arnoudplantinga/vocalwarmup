@@ -99,6 +99,20 @@ export const EXERCISES = [
         restBeats: 0.5,
         defaultBpm: 80,
     },
+    {
+        id: 'slow-octave-leap',
+        nameKey: 'exercise.slow-octave-leap',
+        chordStart: { intervals: [0, 4, 7], beats: 1 },
+        notes: [
+            { interval: 0, beats: 2 },
+            { interval: 12, beats: 4 },
+        ],
+        chordEnd: { intervals: [0, 4, 7], beats: 1 },
+        scale: 'major',
+        step: { mode: 'chromatic', amount: 1 },
+        restBeats: 1,
+        defaultBpm: 60,
+    },
 ];
 
 export function getExercise(id) {

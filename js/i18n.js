@@ -42,6 +42,7 @@ const STRINGS = {
         'exercise.octave-arpeggio': 'Octave Arpeggio',
         'exercise.sustained-fifth': 'Sustained Fifth',
         'exercise.octave-siren': 'Octave Siren (lip trill)',
+        'exercise.slow-octave-leap': 'Slow Octave Leap',
     },
     nl: {
         'app.title': 'Zangwarming-up',
@@ -78,6 +79,7 @@ const STRINGS = {
         'exercise.octave-arpeggio': 'Octaafarpeggio',
         'exercise.sustained-fifth': 'Aangehouden Kwint',
         'exercise.octave-siren': 'Octaafsirene (liptriller)',
+        'exercise.slow-octave-leap': 'Langzame Octaafsprong',
     },
 };
 
