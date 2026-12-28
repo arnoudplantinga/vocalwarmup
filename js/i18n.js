@@ -40,9 +40,8 @@ const STRINGS = {
         'status.rangeEndPickKey': 'Reached the end of the range — pick a new key to continue.',
         'exercise.five-note-scale': 'Five-Note Scale',
         'exercise.octave-arpeggio': 'Octave Arpeggio',
-        'exercise.sustained-fifth': 'Sustained Fifth',
-        'exercise.octave-siren': 'Octave Siren (lip trill)',
-        'exercise.slow-octave-leap': 'Slow Octave Leap',
+        'exercise.slow-octave-leap': 'Octave Leap',
+        'exercise.sowieso': 'Sowieso',
     },
     nl: {
         'app.title': 'Zangwarming-up',
@@ -77,9 +76,8 @@ const STRINGS = {
         'status.rangeEndPickKey': 'Einde van het bereik bereikt — kies een nieuwe toonsoort om verder te gaan.',
         'exercise.five-note-scale': 'Vijftonige Toonladder',
         'exercise.octave-arpeggio': 'Octaafarpeggio',
-        'exercise.sustained-fifth': 'Aangehouden Kwint',
-        'exercise.octave-siren': 'Octaafsirene (liptriller)',
-        'exercise.slow-octave-leap': 'Langzame Octaafsprong',
+        'exercise.slow-octave-leap': 'Octaafsprong',
+        'exercise.sowieso': 'Sowieso',
     },
 };
 
